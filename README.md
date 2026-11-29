@@ -21,6 +21,7 @@ Two video channels are in use , ch0 - native 2592x1944x20fps  -VPSS get frames t
 Night: YOLO gets a grey picture while Majestic's night mode is on; the e-mail picture stays in colour. --scene indoor|outdoor and --range near|far are presets . If the sensor delivers far fewer frames than video1.fps (slow shutter at dusk), it writes a warning to the log.
 
 A bit more about the options - default in ()  I left technical debug parameters with no comments : 
+
 --model (./model/yolo26n-fp16_256_192) yolo26 files for usage,
 --fp32(--fp16) - I don't recommend it for changing,
 --out (/tmp/sdetector) the directory for output pictures and logs, 
@@ -49,6 +50,7 @@ A bit more about the options - default in ()  I left technical debug parameters 
 --status 30,
 --frames,
 --verbose. 
+
 The current presets: 
     indoor = grey at night, conf 0.50, min window 450 px; 
     outdoor = grey at night, conf 0.45, min window 128 px (untested guess); 
