@@ -22,10 +22,10 @@ Night: YOLO gets a grey picture while Majestic's night mode is on; the e-mail pi
 
 A bit more about the options - default in ()  I left technical debug parameters with no comments : 
 
---model (./model/yolo26n-fp16_256_192) yolo26 files for usage,
---fp32(--fp16) - I don't recommend it for changing,
---out (/tmp/sdetector) the directory for output pictures and logs, 
---keep 10,
+- --model (./model/yolo26n-fp16_256_192) yolo26 files for usage,
+- --fp32(--fp16) - I don't recommend it for changing,
+- --out (/tmp/sdetector) the directory for output pictures and logs, 
+- --keep 10,
 --classes (0) - standard COCO classes 0 -humans,
 --conf 0.45 (0.30-0.99) - the confidence level that means the event,
 --vote 2/3, 
