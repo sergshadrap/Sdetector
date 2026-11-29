@@ -19,6 +19,7 @@ Memory on 128 MB boards is tight (see OpenIPC/firmware#2828): set isp.blkCnt to 
 Two video channels are in use , ch0 - native 2592x1944x20fps  -VPSS get frames there, ch1- 640x480x15fps -IVE check the movement there. 
 
 Night: YOLO gets a grey picture while Majestic's night mode is on; the e-mail picture stays in colour. --scene indoor|outdoor and --range near|far are presets . If the sensor delivers far fewer frames than video1.fps (slow shutter at dusk), it writes a warning to the log.
+
 A bit more about the options - default in ()  I left technical debug parameters with no comments : 
 --model (./model/yolo26n-fp16_256_192) yolo26 files for usage,
 --fp32(--fp16) - I don't recommend it for changing,
