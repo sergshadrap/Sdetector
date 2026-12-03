@@ -12,8 +12,7 @@ How to use:
   cd /detector and  run  LD_LIBRARY_PATH=./lib/ive_neo:./lib/mpi_neo LD_PRELOAD=./lib/libstubs.so ./bin/sdetector --model=./model/yolo26n-fp16_256_192 --scene=indoor
 - Or you can just simple copy detector-install.sh into /tmp and run, it setup the files, then run as was showed before  : 
 LD_LIBRARY_PATH=./lib/ive_neo:./lib/mpi_neo LD_PRELOAD=./lib/libstubs.so ./bin/sdetector --model=./model/yolo26n-fp16_256_192 --scene=indoor (the parameters you choose are up to you).
-# DON'T FORGET delete  detector-install.sh or reboot the camera before the run, you might out of memory!
-# Sometime on new firmware you will need change allocator set_allocator cma 48M and reboot. It changes memory allocator from auto.
+# DON'T FORGET delete  detector-install.sh or reboot the camera before the run, you might out of memory! Sometime on new firmware you will need change allocator set_allocator cma 48M and reboot. It changes memory allocator from auto.
 Second variant of the run you might like (at the background) :
 - cd /detector; nohup LD_LIBRARY_PATH=./lib/ive_neo:./lib/mpi_neo LD_PRELOAD=./lib/libstubs.so ./bin/sdetector --model=./model/yolo26n-fp16_256_192 --scene=indoor > /tmp/detect.log 2>&1 &
   
