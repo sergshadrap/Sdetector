@@ -10,7 +10,7 @@ How to use:
 - Prepare video source in majestic : setup ch0 - native 2592x1944x20fps and  ch1- 640x480x15fps , arrange secured perimeter in majestic "motion detection" , you don't need switching on native motion detector - only zone is important (read from /etc/majestic.yaml). Majestic must be running.
 - Copy bin/sdetector, lib/ (the vendor ive_neo and mpi_neo libraries and libstubs.so) and model/ bin and param files , stop other copies, then
   cd /detector and  run  LD_LIBRARY_PATH=./lib/ive_neo:./lib/mpi_neo LD_PRELOAD=./lib/libstubs.so ./bin/sdetector --model=./model/yolo26n-fp16_256_192 --scene=indoor
-- Or you can just simple copy detector-install.sh into /tmp and run, it setup the files, then run as was showed before: 
+- Or you can just simple copy detector-install.sh into /tmp and run, it setup the files, then run as was showed before , #DON'T FORGET delete  detector-install.sh or reboot the camera : 
 LD_LIBRARY_PATH=./lib/ive_neo:./lib/mpi_neo LD_PRELOAD=./lib/libstubs.so ./bin/sdetector --model=./model/yolo26n-fp16_256_192 --scene=indoor (the parameters you choose are up to you).
 Second variant of the run you might like (at the background) :
 - cd /detector; nohup LD_LIBRARY_PATH=./lib/ive_neo:./lib/mpi_neo LD_PRELOAD=./lib/libstubs.so ./bin/sdetector --model=./model/yolo26n-fp16_256_192 --scene=indoor > /tmp/detect.log 2>&1 &
